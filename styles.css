@@ -1,0 +1,40 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f5f5f5;
+}
+
+h1 {
+    text-align: center;
+    padding: 20px 0;
+    margin: 0;
+}
+
+.gallery-container {
+    width: 100%;
+    overflow-x: scroll;
+    white-space: nowrap;
+    padding: 20px 0;
+    background: #fff;
+    border-top: 1px solid #ddd;
+    border-bottom: 1px solid #ddd;
+}
+
+.gallery {
+    display: flex;
+    gap: 20px;
+    padding: 0 20px;
+}
+
+.gallery img {
+    width: 260px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 8px;
+    transition: transform 0.2s ease;
+    cursor: pointer;
+}
+
+.gallery img:hover {
+    transform: scale(1.05);
+}
